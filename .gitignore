@@ -8,3 +8,49 @@ smartfoot.db
 *.db
 # Private API documentation
 Rapport/api.txt
+# Generated analysis files
+ball_motion_analysis.csv
+ball_tracking_result.csv
+
+# Generated images
+after_shot.jpg
+diagnostic_frames.jpg
+goal_area_check.jpg
+goal_frame*.jpg
+goal_sequence.jpg
+
+# Generated audio
+commentary_*.mp3
+
+# Generated videos
+ball_tracking_result.mp4
+goal_diagnostic.mp4
+goal_result.mp4
+goal_tracking_debug.mp4
+soccer_ball_result.mp4
+commentary_*.mp4
+writer_test.mp4
+
+# YOLO generated output
+runs/
+
+# Local project tree
+project_tree.txt# Generated goal analysis
+
+goal_event.json
+goal_evidence.json
+# Local data and generated results
+data/
+
+# Model files
+models/yolo-sn-ball-opt.pt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database
+*.db
+project_tree.txt
+
+# Generated goal analysis
